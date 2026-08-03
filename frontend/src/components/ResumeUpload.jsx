@@ -20,7 +20,7 @@ function ResumeUpload(){
 
         try{
             const response = await axios.post(
-               "http://127.0.0.1:8000/upload-resume",
+               "https://resume-analyzer-2yep.onrender.com/upload-resume",
                formData 
             );
             setResult(response.data);
@@ -34,7 +34,7 @@ function ResumeUpload(){
     const handleAnalyze = async() => {
       try{
         const response = await axios.post(
-            "http://127.0.0.1:8000/analyze-resume",
+            "https://resume-analyzer-2yep.onrender.com/analyze-resume",
             {
                 job_description: jobDescription
             }
@@ -51,7 +51,7 @@ function ResumeUpload(){
     const handleGenerateResume = async() => {
       try{
         const response = await axios.post(
-             "http://127.0.0.1:8000/generate-resume",
+             "https://resume-analyzer-2yep.onrender.com/generate-resume",
              {
                 job_description : jobDescription
              }
@@ -70,7 +70,7 @@ function ResumeUpload(){
     const handleDownloadResume = async() => {
       try{
       const response = await axios.post(
-        "http://127.0.0.1:8000/download-resume",
+        "https://resume-analyzer-2yep.onrender.com/download-resume",
         {
           job_description: jobDescription
         },
