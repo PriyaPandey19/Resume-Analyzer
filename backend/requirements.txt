@@ -3,8 +3,6 @@ uvicorn
 python-multipart
 pymupdf
 pydantic
-sentence-transformers
-scikit-learn
 mistralai
 reportlab
 python-dotenv
