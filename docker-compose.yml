@@ -1,0 +1,31 @@
+services:
+
+  backend:
+    build:
+      context: ./backend
+
+    container_name: resume-analyzer-backend
+
+    ports:
+      - "8000:8000"
+
+    env_file:
+      - ./backend/.env
+
+    volumes:
+      - resume_uploads:/app/uploads
+
+  frontend:
+    build:
+      context: ./frontend
+
+    container_name: resume-analyzer-frontend
+
+    ports:
+      - "5173:80"
+
+    depends_on:
+      - backend
+
+volumes:
+  resume_uploads:
