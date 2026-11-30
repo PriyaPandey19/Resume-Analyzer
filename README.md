@@ -35,7 +35,6 @@ An AI-powered Resume Analyzer that evaluates resumes against job descriptions an
 * Resume optimization assistant
 * Job recommendation system
 * Multi-format resume support
-
 ## Author
 
 Priya Pandey
