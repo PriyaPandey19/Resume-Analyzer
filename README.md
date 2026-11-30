@@ -1,5 +1,4 @@
 # Smart ATS Resume Analyzer
-
 An AI-powered Resume Analyzer that evaluates resumes against job descriptions and provides ATS-based insights, skill-gap analysis, and personalized improvement suggestions.
 
 ## Features
