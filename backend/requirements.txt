@@ -7,3 +7,4 @@ mistralai
 reportlab
 python-dotenv
 pytest
+httpx
