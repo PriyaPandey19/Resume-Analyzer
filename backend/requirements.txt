@@ -6,3 +6,4 @@ pydantic
 mistralai
 reportlab
 python-dotenv
+pytest
